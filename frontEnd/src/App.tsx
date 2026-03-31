@@ -32,6 +32,15 @@ import { useAuth } from "./context/AuthContext";
 import { PublicRoute, ProtectedRoute } from "./Regulator";
 import CommunityHub from "./pages/sacramental/CommunityHub";
 
+
+import {Sacramentals} from "./pages/Projects/pages/Sacramentals";
+import {Tshirts} from "./pages/Projects/pages/Tshirts";
+import {Chairs} from "./pages/Projects/pages/Chairs";
+import {Instruments} from "./pages/Projects/pages/Instruments";
+import {OtherProjects} from "./pages/Projects/pages/OtherProjects";
+
+
+
 // Lazy-loaded component
 const Login = lazy(() => import("./pages/Authorization/Login"));
 
@@ -107,6 +116,12 @@ const App: React.FC = () => {
             <Route path="liturgy" element={<Liturgy />} />
             <Route path="rosary" element={<Rosary />} />
             <Route path="challenge" element={<Challenge />} />
+
+          <Route path="sacramentals" element={<Sacramentals/>} />
+        <Route path="t-shirts" element={<Tshirts />} />
+        <Route path="chairs" element={<Chairs />} />
+        <Route path="instruments" element={<Instruments />} />
+        <Route path="other-projects" element={<OtherProjects />} />
           </Route>
 
           <Route path="community-hub" element={<CommunityHub />} />
